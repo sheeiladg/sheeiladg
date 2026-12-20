@@ -142,20 +142,4 @@
 
 ---
 
-<h2 align="center">CONTACT</h2>
-
-<p align="center">
-  Interested in opportunities in Data Science,
-  Machine Learning and Artificial Intelligence.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/sheila-d%C3%ADaz-gim%C3%A9nez-029502379/">
-    <img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:sheila20042@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-334155?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-</p>
-
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:080d1b&height=100&section=footer"/>
