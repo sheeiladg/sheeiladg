@@ -34,41 +34,6 @@
   <b>anomaly detection</b> and <b>LLM-based agentic systems</b>.
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <b>EDUCATION</b>
-      <br><br>
-      Data Science
-      <br>
-      <sub>Universitat Politècnica de València</sub>
-    </td>
-    <td align="center" width="50%">
-      <b>CURRENT STUDIES</b>
-      <br><br>
-      Artificial Intelligence
-      <br>
-      <sub>Master's Degree</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center">
-      <b>RESEARCH FOCUS</b>
-      <br><br>
-      Predictive Maintenance
-      <br>
-      <sub>Anomaly Detection</sub>
-    </td>
-    <td align="center">
-      <b>CAREER GOAL</b>
-      <br><br>
-      AI & Machine Learning
-      <br>
-      <sub>Open to internship opportunities</sub>
-    </td>
-  </tr>
-</table>
-
 ---
 
 <h2 align="center">TECHNICAL SKILLS</h2>
