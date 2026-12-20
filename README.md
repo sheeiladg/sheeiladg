@@ -3,26 +3,26 @@
 
 <!-- Texto animado que se escribe solo -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Data+Scientist+%F0%9F%93%8A;MSc+student+in+Artificial+Intelligence+%F0%9F%A4%96;Predictive+maintenance+%26+anomaly+detection;Building+AI+agents+%F0%9F%9A%86" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=3B82F6&center=true&vCenter=true&width=600&lines=Data+Scientist;MSc+student+in+Artificial+Intelligence;Predictive+maintenance+%26+anomaly+detection;Building+AI+agents" />
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/TU-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/sheila-d%C3%ADaz-gim%C3%A9nez-029502379/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:TU-EMAIL@ejemplo.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
 ---
 
-### 👩‍💻 About me
+### About me
 **Data Scientist (BSc, Universitat Politècnica de València) · MSc student in Artificial Intelligence**
 
 I build machine learning systems for real-world industrial problems — mainly **predictive maintenance**, **anomaly detection** and **LLM-based agentic systems**.
 
-🔍 Currently looking for **internship opportunities in ML / AI**.
+Currently looking for **internship opportunities in ML / AI**.
 
 ---
 
-### 🚆 Featured projects
+### Featured projects
 
 **[Predictive Maintenance for Railway Systems](https://github.com/sheeiladg)** — *Bachelor's thesis*  
 Anomaly detection on the MetroPT dataset using LSTM Autoencoders combined with fuzzy logic to turn reconstruction errors into interpretable failure alerts.
@@ -32,7 +32,7 @@ A railway control center prototype where AI agents monitor operations and suppor
 
 ---
 
-### 🛠️ Tech stack
+### Tech stack
 
 **Languages**  
 <img src="https://skillicons.dev/icons?i=python,r,mysql&theme=dark" />
@@ -49,5 +49,3 @@ A railway control center prototype where AI agents monitor operations and suppor
 
 <!-- Pie con ola -->
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,100:1e3a8a&height=100&section=footer" />
-
-
