@@ -1,6 +1,6 @@
 <!-- Cabecera con ola animada -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving\&color=0:1e3a8a,100:3b82f6\&height=180\&section=header\&text=Hi,%20I'm%20\[Tu%20nombre]\&fontColor=ffffff\&fontSize=40\&fontAlignY=35\&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving\&color=0:1e3a8a,100:3b82f6\&height=180\&section=header\&text=Hi,%20I'm%20\[Sheila%20Díaz]\&fontColor=ffffff\&fontSize=40\&fontAlignY=35\&animation=fadeIn" />
 
 
 
